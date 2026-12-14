@@ -31,7 +31,7 @@ public:
 	{
 		if (!urgent.empty())
 		{
-			Patient p= urgent.top();
+			Patient p = urgent.top();
 			urgent.pop();
 			return p;
 		}

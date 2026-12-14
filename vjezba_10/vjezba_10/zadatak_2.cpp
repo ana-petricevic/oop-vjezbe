@@ -101,7 +101,7 @@ int main()
 	MinMax<Song> song_range;
 
 	song_range.add({ "Darkness", "RATM", 221 });
-	song_range.add({"B.Y.O.B", "SOAD", 255});
+	song_range.add({ "B.Y.O.B", "SOAD", 255 });
 	song_range.add({ "Kalopsia", "QOTSA", 278 });
 	song_range.add({ "Fight Like a Brave", "RHCP", 233 });
 

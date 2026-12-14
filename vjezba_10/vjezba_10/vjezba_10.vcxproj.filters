@@ -21,16 +21,16 @@
     <ClCompile Include="zadatak_2.cpp">
       <Filter>Source Files</Filter>
     </ClCompile>
-    <ClCompile Include="zadatak_3.cpp">
+    <ClCompile Include="zadtaka_3.cpp">
       <Filter>Source Files</Filter>
     </ClCompile>
-    <ClCompile Include="..\..\10_kod\zadatak_4.cpp">
+    <ClCompile Include="zadatak_4.cpp">
       <Filter>Source Files</Filter>
     </ClCompile>
-    <ClCompile Include="..\..\10_kod\zadatak_5.cpp">
+    <ClCompile Include="zadatak_5.cpp">
       <Filter>Source Files</Filter>
     </ClCompile>
-    <ClCompile Include="..\..\10_kod\zadatak_6.cpp">
+    <ClCompile Include="zadatak_6.cpp">
       <Filter>Source Files</Filter>
     </ClCompile>
   </ItemGroup>
